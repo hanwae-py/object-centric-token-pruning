@@ -1,0 +1,1083 @@
+{
+  "best": {
+    "epoch": 30,
+    "loss": 0.023693537339568138,
+    "macro_f1": 0.770656408362878,
+    "heads": {
+      "target": {
+        "f1": 0.6923506420993858,
+        "threshold": 0.85,
+        "positives": 827
+      },
+      "goal": {
+        "f1": 0.8832807570977917,
+        "threshold": 0.9,
+        "positives": 1883
+      },
+      "hand": {
+        "f1": 0.8357641090678504,
+        "threshold": 0.85,
+        "positives": 761
+      },
+      "route": {
+        "f1": 0.6933835395373857,
+        "threshold": 0.8,
+        "positives": 1714
+      },
+      "closed_drawer_border": {
+        "f1": 0.7485029940119761,
+        "threshold": 0.9,
+        "positives": 318
+      }
+    },
+    "budget_selection": {
+      "mean_tokens": 62.0,
+      "budget": 62,
+      "role_reservations": {
+        "target": 24,
+        "goal": 18,
+        "hand": 8,
+        "route": 8,
+        "closed_drawer_border": 4
+      },
+      "coverage": {
+        "target": 0.9492140266021766,
+        "goal": 0.9017525225703664,
+        "hand": 0.9986859395532195,
+        "route": 0.9690781796966161,
+        "closed_drawer_border": 0.5125786163522013
+      }
+    }
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "loss": 0.40429991483688354,
+      "macro_f1": 0.6119349629563372,
+      "heads": {
+        "target": {
+          "f1": 0.5604963805584281,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.7796780684104627,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.6402214022140221,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.5299032541776605,
+          "threshold": 0.85,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.5493757094211124,
+          "threshold": 0.7000000000000001,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "loss": 0.19921085238456726,
+      "macro_f1": 0.6575582230182742,
+      "heads": {
+        "target": {
+          "f1": 0.5772076961026147,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8505251817936978,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.6858536585365854,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.5796715490457168,
+          "threshold": 0.85,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.5945330296127562,
+          "threshold": 0.85,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "loss": 0.14819535613059998,
+      "macro_f1": 0.6910201729210822,
+      "heads": {
+        "target": {
+          "f1": 0.6161137440758294,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8661787767903816,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.7394957983193278,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6175298804780877,
+          "threshold": 0.85,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.6157826649417852,
+          "threshold": 0.85,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 4,
+      "loss": 0.11813336610794067,
+      "macro_f1": 0.7010015815626098,
+      "heads": {
+        "target": {
+          "f1": 0.6101190476190477,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8791946308724832,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.7661691542288557,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6224707135250266,
+          "threshold": 0.9,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.6270543615676359,
+          "threshold": 0.8,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "loss": 0.10013620555400848,
+      "macro_f1": 0.7058641350318025,
+      "heads": {
+        "target": {
+          "f1": 0.6494192185850053,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8522639068564036,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.7793952967525196,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6293843512386559,
+          "threshold": 0.8,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.6188579017264276,
+          "threshold": 0.75,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 6,
+      "loss": 0.08624602854251862,
+      "macro_f1": 0.7180832163485982,
+      "heads": {
+        "target": {
+          "f1": 0.6491978609625668,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8813192754798594,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.7619047619047619,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6450815620365793,
+          "threshold": 0.85,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.6529126213592233,
+          "threshold": 0.65,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 7,
+      "loss": 0.07438462972640991,
+      "macro_f1": 0.7281854101019487,
+      "heads": {
+        "target": {
+          "f1": 0.6639175257731958,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8809716599190284,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8009340338587274,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6572793562987176,
+          "threshold": 0.85,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.6378244746600742,
+          "threshold": 0.8,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 8,
+      "loss": 0.06746751815080643,
+      "macro_f1": 0.7281247229210395,
+      "heads": {
+        "target": {
+          "f1": 0.6542553191489362,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.856621480709072,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.801377726750861,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6560527038155366,
+          "threshold": 0.9,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.672316384180791,
+          "threshold": 0.7000000000000001,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 9,
+      "loss": 0.06261353939771652,
+      "macro_f1": 0.7339561293599429,
+      "heads": {
+        "target": {
+          "f1": 0.6621697582911749,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.885792349726776,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.7938144329896907,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6705075445816187,
+          "threshold": 0.9,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.657496561210454,
+          "threshold": 0.8,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 10,
+      "loss": 0.056428927928209305,
+      "macro_f1": 0.7345637468835478,
+      "heads": {
+        "target": {
+          "f1": 0.6562150055991042,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8953205301595889,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.7735644637053087,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6653040367910067,
+          "threshold": 0.85,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.6824146981627297,
+          "threshold": 0.75,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 11,
+      "loss": 0.05055789649486542,
+      "macro_f1": 0.7521144234024725,
+      "heads": {
+        "target": {
+          "f1": 0.6893716970052848,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8941240184132142,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8074031231925969,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6750468039582777,
+          "threshold": 0.85,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.6946264744429882,
+          "threshold": 0.65,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 12,
+      "loss": 0.04831811413168907,
+      "macro_f1": 0.738843920224204,
+      "heads": {
+        "target": {
+          "f1": 0.656155245603396,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8878281622911695,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8026634382566586,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6701058919359218,
+          "threshold": 0.8,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.6774668630338734,
+          "threshold": 0.45000000000000007,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 13,
+      "loss": 0.04611217603087425,
+      "macro_f1": 0.7451670729267393,
+      "heads": {
+        "target": {
+          "f1": 0.680577849117175,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8791666666666667,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8144963144963145,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6779379157427938,
+          "threshold": 0.9,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.6736566186107471,
+          "threshold": 0.45000000000000007,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 14,
+      "loss": 0.04252929612994194,
+      "macro_f1": 0.7370025569748726,
+      "heads": {
+        "target": {
+          "f1": 0.6873065015479877,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8806941431670282,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.7960488088320744,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6625954198473283,
+          "threshold": 0.7000000000000001,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.6583679114799447,
+          "threshold": 0.7000000000000001,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 15,
+      "loss": 0.03957318887114525,
+      "macro_f1": 0.7557738194995519,
+      "heads": {
+        "target": {
+          "f1": 0.692967409948542,
+          "threshold": 0.85,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8710968775020016,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8266502159161012,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.687299893276414,
+          "threshold": 0.7000000000000001,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.7008547008547008,
+          "threshold": 0.75,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 16,
+      "loss": 0.03697230666875839,
+      "macro_f1": 0.7568507585599594,
+      "heads": {
+        "target": {
+          "f1": 0.7048300536672629,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8844621513944223,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8243243243243243,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6783295711060948,
+          "threshold": 0.9,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.6923076923076923,
+          "threshold": 0.25,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 17,
+      "loss": 0.03545362129807472,
+      "macro_f1": 0.7557703196590347,
+      "heads": {
+        "target": {
+          "f1": 0.6692563817980022,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8842907704873401,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8256658595641646,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6811635131318836,
+          "threshold": 0.85,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.718475073313783,
+          "threshold": 0.6,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 18,
+      "loss": 0.0350135900080204,
+      "macro_f1": 0.753048890895733,
+      "heads": {
+        "target": {
+          "f1": 0.6896935933147632,
+          "threshold": 0.85,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8745387453874539,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8061104582843713,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6759474091260634,
+          "threshold": 0.75,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.7189542483660131,
+          "threshold": 0.75,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 19,
+      "loss": 0.0348987802863121,
+      "macro_f1": 0.7481372263724497,
+      "heads": {
+        "target": {
+          "f1": 0.6867000556483027,
+          "threshold": 0.85,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8832622601279317,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8248447204968944,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6765980498374865,
+          "threshold": 0.85,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.6692810457516339,
+          "threshold": 0.75,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 20,
+      "loss": 0.03367161005735397,
+      "macro_f1": 0.7597036383273529,
+      "heads": {
+        "target": {
+          "f1": 0.704686617730096,
+          "threshold": 0.5,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8747129369737178,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8200836820083682,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6901012373453318,
+          "threshold": 0.85,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.7089337175792507,
+          "threshold": 0.8,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 21,
+      "loss": 0.028351226821541786,
+      "macro_f1": 0.7607166562535395,
+      "heads": {
+        "target": {
+          "f1": 0.7056758338209479,
+          "threshold": 0.85,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8759989688063934,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8142244022072348,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6752,
+          "threshold": 0.9,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.732484076433121,
+          "threshold": 0.75,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 22,
+      "loss": 0.029783301055431366,
+      "macro_f1": 0.7561986391486386,
+      "heads": {
+        "target": {
+          "f1": 0.6843730697961705,
+          "threshold": 0.85,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8639753149910002,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8191293684855917,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6891287180837062,
+          "threshold": 0.65,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.7243867243867244,
+          "threshold": 0.15000000000000002,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 23,
+      "loss": 0.026630209758877754,
+      "macro_f1": 0.7647833882091469,
+      "heads": {
+        "target": {
+          "f1": 0.706163973668462,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8795923840171628,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.7908831908831909,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6957245974458635,
+          "threshold": 0.9,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.7515527950310559,
+          "threshold": 0.6,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 24,
+      "loss": 0.02619180455803871,
+      "macro_f1": 0.7694924760723735,
+      "heads": {
+        "target": {
+          "f1": 0.7034242600116076,
+          "threshold": 0.8,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8948220064724919,
+          "threshold": 0.85,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8286951144094001,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6900584795321637,
+          "threshold": 0.8,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.7304625199362041,
+          "threshold": 0.65,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 25,
+      "loss": 0.025846049189567566,
+      "macro_f1": 0.7592275124129728,
+      "heads": {
+        "target": {
+          "f1": 0.673733804475854,
+          "threshold": 0.8,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.897782585181179,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8183464091732046,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6945630515229149,
+          "threshold": 0.85,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.7117117117117117,
+          "threshold": 0.15000000000000002,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 26,
+      "loss": 0.025919849053025246,
+      "macro_f1": 0.7675137613589988,
+      "heads": {
+        "target": {
+          "f1": 0.7081930415263749,
+          "threshold": 0.75,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8726989888514389,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8304455445544554,
+          "threshold": 0.85,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6954620010934938,
+          "threshold": 0.85,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.7307692307692307,
+          "threshold": 0.55,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 27,
+      "loss": 0.02513960376381874,
+      "macro_f1": 0.7652790566158238,
+      "heads": {
+        "target": {
+          "f1": 0.684181106763555,
+          "threshold": 0.85,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8944265809217578,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.83,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6995394202113249,
+          "threshold": 0.7000000000000001,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.7182481751824817,
+          "threshold": 0.7000000000000001,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 28,
+      "loss": 0.025101397186517715,
+      "macro_f1": 0.7599781783725337,
+      "heads": {
+        "target": {
+          "f1": 0.693034238488784,
+          "threshold": 0.85,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.883867577509196,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8216283405842137,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6868521549372614,
+          "threshold": 0.85,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.7145085803432137,
+          "threshold": 0.6,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 29,
+      "loss": 0.025227703154087067,
+      "macro_f1": 0.7592792288774011,
+      "heads": {
+        "target": {
+          "f1": 0.7004025301897643,
+          "threshold": 0.9,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8684619368203004,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8341772151898734,
+          "threshold": 0.9,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.7020361342127903,
+          "threshold": 0.9,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.6913183279742765,
+          "threshold": 0.2,
+          "positives": 318
+        }
+      }
+    },
+    {
+      "epoch": 30,
+      "loss": 0.023693537339568138,
+      "macro_f1": 0.770656408362878,
+      "heads": {
+        "target": {
+          "f1": 0.6923506420993858,
+          "threshold": 0.85,
+          "positives": 827
+        },
+        "goal": {
+          "f1": 0.8832807570977917,
+          "threshold": 0.9,
+          "positives": 1883
+        },
+        "hand": {
+          "f1": 0.8357641090678504,
+          "threshold": 0.85,
+          "positives": 761
+        },
+        "route": {
+          "f1": 0.6933835395373857,
+          "threshold": 0.8,
+          "positives": 1714
+        },
+        "closed_drawer_border": {
+          "f1": 0.7485029940119761,
+          "threshold": 0.9,
+          "positives": 318
+        }
+      }
+    }
+  ],
+  "training_seconds": 4.384029243141413,
+  "train_frames": 734,
+  "validation_frames": 139,
+  "splits": {
+    "train": [
+      "spatial_t00_i00.npz",
+      "spatial_t00_i01.npz",
+      "spatial_t01_i00.npz",
+      "spatial_t01_i01.npz",
+      "spatial_t02_i00.npz",
+      "spatial_t02_i01.npz",
+      "spatial_t03_i00.npz",
+      "spatial_t03_i01.npz",
+      "spatial_t04_i00.npz",
+      "spatial_t04_i01.npz",
+      "spatial_t05_i01.npz",
+      "spatial_t06_i01.npz",
+      "spatial_t07_i00.npz",
+      "spatial_t08_i00.npz",
+      "spatial_t08_i01.npz",
+      "spatial_t09_i00.npz",
+      "spatial_t09_i01.npz",
+      "object_t01_i00.npz",
+      "object_t01_i01.npz",
+      "object_t02_i00.npz",
+      "object_t02_i01.npz",
+      "object_t03_i00.npz",
+      "object_t03_i01.npz",
+      "object_t04_i00.npz",
+      "object_t04_i01.npz",
+      "object_t05_i00.npz",
+      "object_t05_i01.npz",
+      "object_t06_i00.npz",
+      "object_t06_i01.npz",
+      "object_t07_i00.npz",
+      "object_t07_i01.npz",
+      "object_t08_i00.npz",
+      "object_t08_i01.npz",
+      "object_t09_i00.npz",
+      "goal_t00_i00.npz",
+      "goal_t01_i00.npz",
+      "goal_t01_i01.npz",
+      "goal_t02_i00.npz",
+      "goal_t02_i01.npz",
+      "goal_t03_i00.npz",
+      "goal_t04_i00.npz",
+      "goal_t04_i01.npz",
+      "goal_t05_i00.npz",
+      "goal_t05_i01.npz",
+      "goal_t06_i00.npz",
+      "goal_t07_i00.npz",
+      "goal_t07_i01.npz",
+      "goal_t08_i00.npz",
+      "goal_t08_i01.npz",
+      "goal_t09_i00.npz",
+      "goal_t09_i01.npz"
+    ],
+    "validation": [
+      "spatial_t05_i00.npz",
+      "spatial_t06_i00.npz",
+      "spatial_t07_i01.npz",
+      "object_t00_i00.npz",
+      "object_t00_i01.npz",
+      "object_t09_i01.npz",
+      "goal_t00_i01.npz",
+      "goal_t03_i01.npz",
+      "goal_t06_i01.npz"
+    ]
+  }
+}

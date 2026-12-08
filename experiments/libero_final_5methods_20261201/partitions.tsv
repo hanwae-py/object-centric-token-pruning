@@ -1,0 +1,7 @@
+gpu2_spatial_0_4	2	spatial	0,1,2,3,4
+gpu2_object_0_2	2	object	0,1,2
+gpu3_goal_0_6	3	goal	0,1,2,3,4,5,6
+gpu4_object_3_9	4	object	3,4,5,6,7,8,9
+gpu4_goal_7	4	goal	7
+gpu5_spatial_5_9	5	spatial	5,6,7,8,9
+gpu5_goal_8_9	5	goal	8,9

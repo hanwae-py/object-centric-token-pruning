@@ -1,0 +1,56 @@
+diff --git a/experiments/robot/libero/run_libero_eval.py b/experiments/robot/libero/run_libero_eval.py
+index cdf27f5..ddf084d 100644
+--- a/experiments/robot/libero/run_libero_eval.py
++++ b/experiments/robot/libero/run_libero_eval.py
+@@ -1,3 +1,8 @@
++# weights_only shim
++import torch as _t, functools as _f
++_o=_t.load
++_t.load=lambda *a,**k:(k.setdefault("weights_only",False),_o(*a,**k))[1]
++import tensorflow as _tf; _tf.config.set_visible_devices([], "GPU")
+ """
+ run_libero_eval.py
+ 
+diff --git a/experiments/robot/openvla_utils.py b/experiments/robot/openvla_utils.py
+index c14c9dc..e4a2bf8 100644
+--- a/experiments/robot/openvla_utils.py
++++ b/experiments/robot/openvla_utils.py
+@@ -31,7 +31,7 @@ from prismatic.vla.constants import (
+     ACTION_DIM,
+     ACTION_PROPRIO_NORMALIZATION_TYPE,
+ )
+-from prismatic.vla.datasets.rlds.utils.data_utils import NormalizationType
++from prismatic.vla.constants import NormalizationType  
+ 
+ # Initialize important constants
+ DATE = time.strftime("%Y_%m_%d")
+diff --git a/prismatic/__init__.py b/prismatic/__init__.py
+index fad1d6a..ae084ec 100644
+--- a/prismatic/__init__.py
++++ b/prismatic/__init__.py
+@@ -1 +1 @@
+-from .models import available_model_names, available_models, get_model_description, load
++# Neutralized for HF-inference-only use (avoids model-zoo/dlimp import chain). See openvla_oft/pruning notes.
+diff --git a/prismatic/models/__init__.py b/prismatic/models/__init__.py
+index 073c620..ae084ec 100644
+--- a/prismatic/models/__init__.py
++++ b/prismatic/models/__init__.py
+@@ -1,2 +1 @@
+-from .load import available_model_names, available_models, get_model_description, load, load_vla
+-from .materialize import get_llm_backbone_and_tokenizer, get_vision_backbone_and_transform, get_vlm
++# Neutralized for HF-inference-only use (avoids model-zoo/dlimp import chain). See openvla_oft/pruning notes.
+diff --git a/prismatic/training/__init__.py b/prismatic/training/__init__.py
+index 58c7f8c..9f9fed3 100644
+--- a/prismatic/training/__init__.py
++++ b/prismatic/training/__init__.py
+@@ -1,2 +1 @@
+-from .materialize import get_train_strategy
+-from .metrics import Metrics, VLAMetrics
++# Neutralized for HF-inference-only use.
+diff --git a/prismatic/vla/__init__.py b/prismatic/vla/__init__.py
+index 5d2af70..ae084ec 100644
+--- a/prismatic/vla/__init__.py
++++ b/prismatic/vla/__init__.py
+@@ -1 +1 @@
+-from .materialize import get_vla_dataset_and_collator
++# Neutralized for HF-inference-only use (avoids model-zoo/dlimp import chain). See openvla_oft/pruning notes.

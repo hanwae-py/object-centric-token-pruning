@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+logs/
+MUJOCO_LOG.TXT
+*.lock
+data/
+*.npz
+.env
+*.env
