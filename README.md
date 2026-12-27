@@ -3,10 +3,12 @@
 Code, scorer weights and raw rollout results for the paper
 *Object-Centric Spatial Token Pruning for Vision-Language-Action Models* (IEEE Access, under review).
 
-The method prunes visual tokens inside OpenVLA-OFT on LIBERO. A small MLP scorer per camera view
-keeps the patches that cover task objects. It is trained from a simulator-based spatial teacher, and
-no detector or simulator is needed at inference. A motion gate (as in VLA-ADP) decides which policy
-calls are pruned.
+The method prunes visual tokens inside OpenVLA-OFT on LIBERO. Spatial and Object use the base
+agent- and wrist-view scorers. Goal uses a part-aware agent-view scorer and the base wrist scorer.
+These scorers use the policy's patch embeddings. LIBERO-Long uses a sequential scorer for both
+views that also uses the benchmark task index, its goal conditions, and robot proprioception.
+A simulator teacher supplies the training labels. The motion gate from VLA-ADP decides which
+policy calls are pruned.
 
 ## Repository layout
 
@@ -137,7 +139,9 @@ The trained checkpoints used in the paper are included. Their hashes are in `exp
 * Some p-values in Tables 3, 4, 8 and 14 and the "States 2–49" column of Table 1 were computed with short
   ad-hoc scripts. They follow directly from the raw `task_*.json` files with the McNemar test in
   `analysis/task_bootstrap_ci.py`.
-* The experiments were run on RTX PRO 6000 GPUs. Latency numbers depend on the hardware.
+* The matched rollout comparisons used two RTX PRO 6000 Blackwell Max-Q GPUs and two RTX PRO
+  5000 Blackwell GPUs, with the same task-to-GPU assignment across methods. The matched latency
+  benchmark used one RTX PRO 6000 Blackwell GPU.
 
 ## License
 
